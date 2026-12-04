@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>쇼핑 리스트</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <h1>쇼핑 리스트</h1>
+
+    <form id="add-form" class="add-form" autocomplete="off">
+      <label for="item-input" class="visually-hidden">살 물건</label>
+      <input id="item-input" type="text" maxlength="100" placeholder="예: 우유 1개" required>
+      <button type="submit">추가</button>
+    </form>
+
+    <p id="summary" class="summary" aria-live="polite"></p>
+    <ul id="item-list" class="item-list"></ul>
+    <p id="empty-message" class="empty-message">아직 담은 물건이 없어요. 위에서 추가해 보세요.</p>
+  </main>
+</body>
+</html>
